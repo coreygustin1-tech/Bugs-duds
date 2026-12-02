@@ -1,4 +1,4 @@
-<ROBOT.TXT*DISALLOW>
+<ROBOT.TXT*DISALLOW> Another addes to the pot😡😡😡😡😡😡
 --------------------------------------------------
 TITLE: MFA Fatigue and Push Notification Injection Leading to Unauthorized Access in Google AI Studio
 TARGET PROGRAM: Google VRP (Notifications/Identity)
@@ -39,3 +39,100 @@ Redacted Redacted>>>>>>>>>>>>>>> ..
 
 --------------------------------------------------
 @gemorey26.5daybugginallrights reserved
+
+
+New information qnd evidence of googles weingful boreowing..
+<ROBOT.TXT*DISALLOW>
+--------------------------------------------------
+ Learning of googles use and causation of vrp stopping for the time being....
+AI Mode Conversation
+
+
+You said: google bug bounty lawsuitgoogle bug bounty lawsuit
+
+       There is no active lawsuit over Google's bug bounty program itself. You may be thinking of Google's Open Source Software Vulnerability Rewards Program (OSS VRP) suspension or unrelated privacy lawsuits involving Google.
+
+OSS VRP Suspension (No Lawsuit)
+
+• What happened: Effective October 1, 2026, Google temporarily paused product vulnerability submissions to its OSS VRP due to a surge of invalid, AI-generated reports.
+• Current status: Supply-chain reports, previously submitted reports, and certain Google Cloud repository reports are unaffected. Google plans to reformat the program with an update expected in Q1 2027.
+• Official rules: Details on active programs and payouts are listed in the Google and Alphabet Vulnerability Reward Program (VRP) Rules.
+
+Other Notable Google Legal News
+
+If you saw a headline about a Google software or data lawsuit, it may refer to one of these cases:
+• Android cellular data suits (Csupo v. Google / Taylor v. Google): Lawsuits alleging Android transferred data over users' cellular connections without permission. A $350 million settlement for California users received final court approval in February 2026, with a separate $135 million federal settlement covering other U.S. Android users.
+• Tracking opt-out class action (Rodriguez v. Google): A federal jury awarded over $425 million in September 2025 over data collected after users turned off tracking settings.
+• Gemini / Gmail privacy suit: A proposed class action filed in federal court in California accusing Google of scanning private communications in Gmail, Chat, and Meet for Gemini AI.
+If you have a specific case name, researcher, or news headline in mind, share it and I can look up the exact details for you.
+Google Bug Hunters
+Google and Alphabet Vulnerability Reward Program (VRP) Rules - Rules - Rules & Rewards - Google Bug Hunters
+Google and Alphabet VRP Rules: Covers Google-owned/Alphabet subsidiary web services (e.g., *.google.com, *.youtube.com) and Google/Waymo iOS apps; excludes thir...
+YouTube·CBS Austin
+2:26
+Google ordered to pay over $425 million in damages ...
+Tom's Hardware
+Google freezes open
+October 3, 2026 — # Google freezes open-source bug bounty program amid flood of invalid AI slop submissions — product flaw submissions halted until 2027 as maintainers drown in h...
+settlementinsight.com
+Cellular Class Action Lawsuit: $350M Google Deal, Dec. 5 Form ...
+November 29, 2026 — # Cellular Class Action Lawsuit: $350M Google Deal, Dec. 5 Form ... * SettlementsSettlements * LawsuitsLawsuits * For PartnersFor Partners * 183 open for claims...
+Infosecurity Magazine
+Google Suspends Open
+October 5, 2026 — # Google Plans OSS VRP Overhaul The suspension will not affect OSS VRP supply-chain reports or any reports already submitted, Google said. The company plans to ...
+Boies Schiller Flexner LLP
+BSF Secures $425.7 Million Verdict Against Google
+September 3, 2025 — Boies Schiller Flexner LLP - BSF Secures $425.7 Million Verdict Against Google BSF Secures $425.7 Million Verdict Against Google SEPTEMBER 3, 2025 In the News A...
+MediaPost
+Data Dodge: Google Accused Of Scanning ...
+November 30, 2026 — # Data Dodge: Google Accused Of Scanning Data From Gmail, Other Services * Google has another lawsuit on its hands, this one a class action case over the allege...
+AI responses may include mistakes. For legal advice, consult a professional. Learn more
+        
+       
+Are fucking serious??? Effective October 1, 2026, Google temporarily paused product vulnerability submissions to its OSS VRP due to a surge of invalid, AI-generated reports
+
+Yes, it is completely real. Google officially announced the pause on October 1, 2026.
+While Google’s official announcement cited a "significant rise in automated submissions, the vast majority of which are not valid," security outlets—including TechCrunch and BleepingComputer—confirmed that the flood consisted largely of hallucinated, AI-generated "slop" reports referencing non-existent code and fabricated vulnerabilities.
+
+Why It Happened & Industry Context
+
+• Buried engineers: Open-source maintainers and Google engineers were spending hours manually triaging plausible-sounding bug reports that turned out to be completely fabricated by large language models.
+• A broader trend: Google isn't the first major project to hit a breaking point over AI-generated spam. curl shut down its HackerOne bug bounty program in January 2026 for the exact same reason, and Intel dropped financial rewards from its bug bounty program in September 2026.
+• Where researchers can still submit: According to the Google OSS VRP Rules, the pause only applies to product vulnerabilities in open-source projects like Go, Angular, and Protocol Buffers. Researchers can still submit:
+	• Supply-chain compromises under OSS VRP.
+	• Cloud-impacting flaws via Google's Cloud VRP.
+	• Accepted security fixes via the Google Patch Rewards Program.
+Since Google committed to sharing a program update in Q1 2027, I can set up a task to notify you as soon as they announce changes or reopen OSS VRP submissions. Would you like me to do that?
+X·GoogleVRP
+Google VRP (Google Bug Hunters) on X
+Oct 1, 2026 — Google VRP (Google Bug Hunters) on X: " PSA for open-source bug hunters We are temporarily no longer accepting OSS VRP product vulnerability submissions. This d...
+The Hacker News
+Google Pauses OSS Product Bug Bounty ...
+October 6, 2026 — # Google Pauses OSS Product Bug Bounty Rewards After Surge in Invalid Automated Reports Swati KhandelwalOct 06, 2026 Google has stopped accepting product vuln...
+Cloud Security Alliance (CSA)
+Google OSS VRP Pause
+October 9, 2026 — # Key Takeaways Google paused new product vulnerability submissions to its Open Source Software Vulnerability Rewards Program (OSS VRP) effective October 1, 202...
+Medium·Riya Limba
+Google Just Paused Its Bug Bounty. The Reason Is ...
+Oct 7, 2026 — “We are temporarily no longer accepting OSS VRP product vulnerability submissions. This does not impact OSS VRP supply chain reports, or any outstanding reports...
+TechCrunch
+Google froze its open source bug bounty program due to a 'significant rise' in AI submissions | TechCrunch
+October 4, 2026 — Google: paused Open Source Software Vulnerability Rewards Program (effective October 1; until next year; update promised first quarter of 2027); encouraged part...
+BleepingComputer
+Google halts open-source bug bounty program amid AI spam surge
+October 5, 2026 — Google OSS VRP: temporarily no longer accepting product vulnerability submissions due to automated submissions, mostly not valid; does not impact supply chain r...
+Secarma
+Google pauses open source bug bounty due to ...
+October 6, 2026 — # Google pauses open source bug bounty due to AI-generated submissions Jessica Entwistle October 6 2026 Google has temporarily stopped accepting product vulnera...
+Google Bug Hunters
+Google Open Source Software Vulnerability ...
+Product vulnerabilities. As of October 1, 2026, we are no longer accepting product vulnerabilities submitted to the OSS VRP. For some Google Cloud repos impacti...
+
+Those asshole
+
+It is genuinely frustrating for legitimate security researchers—especially since a wave of low-effort AI spam ended up shutting the door on people doing real, skilled vulnerability work.
+Even with product vulnerabilities paused, legitimate researchers still have a few ways to submit bugs and get paid across Google's ecosystem:
+• Google & Alphabet VRP: Core products like Chrome, Android, Google Cloud, and Google Search are still actively accepting reports and paying out bounties.
+• OSS Supply-Chain Reports: The OSS VRP is still open for supply-chain issues (such as compromised dependencies or build-system flaws in Google's open-source projects).
+• Patch Rewards: If you fix a vulnerability yourself in an eligible open-source project and get the patch merged, you can still claim a bounty through the Patch Rewards program.
+If you want to keep an eye on when Google reopens open-source product submissions, I can set up a task to alert you as soon as they drop their Q1 2027 update. Just say the word
