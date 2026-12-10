@@ -1,0 +1,291 @@
+
+
+
+This ticket was created on your behalf.
+
+Diana Zh. (WhiteBIT)
+
+12 Jul 2026, 11:48 EEST
+
+Hello!
+ 
+You have previously contacted us via our online chat regarding your Bug Bounty submissions. Thank you for your feedback and for your commitment to helping us improve the security of our platform. We have carefully reviewed your concerns, and we would like to provide clear and detailed explanations for each point, as it is essential to us that our collaboration remains entirely transparent and mutually respectful.
+ 
+1. Regarding the application of fixes without reward payout:
+We want to assure you that our platform strictly adheres to the core principles of fairness and Bug Bounty guidelines: if a vulnerability is validated and your report serves as the basis for the fix, a reward is always paid. If a specific report did not receive a bounty, it means that the changes made to the system were not directly triggered by your report. For instance, the issue might have been previously discovered by our internal security team or another researcher (a duplicate), meaning the remediation process was already planned or underway when we received your message. We never utilize external research without proper compensation if it meets all criteria of uniqueness and validity.
+ 
+2. Regarding the request for a video proof (Proof of Concept - PoC):
+Requesting a clear, demonstrable PoC - such as a video - is a standard practice across Bug Bounty programs. Our security team needs to replicate the reported issue in an isolated environment to accurately assess its real-world impact and potential risks. Unfortunately, a purely textual description or a theoretical assumption is often insufficient for full validation. Providing a clear PoC significantly accelerates the evaluation process and helps prevent any misunderstandings.
+ 
+3. Regarding the two other reports that have not received a response yet:
+Please note that all ticket threads on our end are currently closed. If you have not received a response to those reports, it means they could not be processed due to the lack of necessary evidence. We kindly ask you to submit a new message or follow up in those specific threads, ensuring that you provide the full Proof of Concept (PoC) or required documentation. Without these details, our team cannot move forward with the investigation.
+ 
+We truly appreciate your contribution to the cybersecurity of our product and are committed to ensuring that every submission is evaluated with the utmost fairness.
+ 
+In addition, we would like to draw your attention to the fact that you have the option to forward your report to the Hacken platform. There, your report will be thoroughly reviewed by an independent third party, ensuring a completely impartial assessment.
+ 
+Best regards,
+ 
+WhiteBIT Team.
+
+To add additional comments, reply to this email.
+
+
+
+
+
+
+
+WhiteBIT Support
+
+[WNPLRP-X5X2P]
+Your teams already taken my report and more then likely the others hints tj being closed as i did not close them. My reports were in scope, i gave a poc for each report and twice for the first discussed report. The triage literally says thanks but not rewardable yet ill pass it on to the engineers to use your fix.  The triage tried say it was not considered a threat and tried close out the report at which i proved they was inaccurate. Next asking for a video proof of concept is not standard practice if you do not ha e a recorder on your phone or computer thats inpossible to achieve and denying security threats cause one cant read or execute a code properly sounds more like a triage issue not a submitter... They want a video so they can slap it with your report, put thier name on it, cut the submitter out, and collect the reward. I have learned its a mass issue within bug programs causing more threats then the bugs they're hunting. They closed my reports and ghosted me like they all do while strictly saying we are gona use my fix...An lack evidence so they hid the fact? Well I have some please fully review i was actually told go to the 3rd party platform but had missed the message till after a few responses I even questioned the triage why told me submitt to the hacker platform then accepted and took my reports. After they are handed over they loose all value. The other reports were put on hold if emails where properly viewed uts states such due to the issues within the first.  I still have the other remake of the poc which a first was sent as well a full and complete quality written report with the fix not just a summary of a bug
+Show quoted text
+Whys it mentikning setting up a account for?
+Show quoted text
+
+
+Your request (684283) has been updated. To add additional comments, reply to this email.
+
+Olena T. (WhiteBIT)
+
+12 Jul 2026, 22:31 EEST
+
+Hello!
+ 
+We are already working on analyzing the information on your request and will get back to you soon with an answer.
+ 
+Please wait!
+
+mr.gullable2
+
+12 Jul 2026, 22:29 EEST
+
+This is a follow-up to your previous request #683907 "WhiteBIT Support"
+Your teams already taken my report and more then likely the others hints tj being closed as i did not close them. My reports were in scope, i gave a poc for each report and twice for the first discussed report. The triage literally says thanks but not rewardable yet ill pass it on to the engineers to use your fix.  The triage tried say it was not considered a threat and tried close out the report at which i proved they was inaccurate. Next asking for a video proof of concept is not standard practice if you do not ha e a recorder on your phone or computer thats inpossible to achieve and denying security threats cause one cant read or execute a code properly sounds more like a triage issue not a submitter... They want a video so they can slap it with your report, put thier name on it, cut the submitter out, and collect the reward. I have learned its a mass issue within bug programs causing more threats then the bugs they're hunting. They closed my reports and ghosted me like they all do while strictly saying we are gona use my fix...An lack evidence so they hid the fact? Well I have some please fully review i was actually told go to the 3rd party platform but had missed the message till after a few responses I even questioned the triage why told me submitt to the hacker platform then accepted and took my reports. After they are handed over they loose all value. The other reports were put on hold if emails where properly viewed uts states such due to the issues within the first.  I still have the other remake of the poc which a first was sent as well a full and complete quality written report with the fix not just a summary of a bug
+
+
+Attachment(s)
+Gmail - Re_ Vulnerability report #2_3(1).PDF
+
+
+
+
+
+
+
+WhiteBIT Support
+
+[9700G4-107GJ]
+
+
+Your request (684283) has been updated. To add additional comments, reply to this email.
+
+Olena T. (WhiteBIT)
+
+12 Jul 2026, 23:51 EEST
+
+Thank you for the inquiry!
+ 
+As mentioned earlier, our platform is firmly committed to the principles of fairness and Bug Bounty guidelines: Whenever a reported vulnerability is validated and the report serves as the basis for the fix, a reward is paid. If the report did not receive a reward, it indicates that the changes were not directly triggered by the report. Please, note that we do not use external researches without appropriate compensation if it fulfills all criteria of originality and validity.
+ 
+Regarding the request for a video proof, as mentioned, our security team must be able to replicate the reported issue in an isolated environment to accurately assess its real-world impact and potential risks. Providing a clear PoC significantly accelerates the evaluation process and helps avoid potential misunderstandings.
+ 
+If you have not received a response to the reports, it means they could not be processed due to the lack of necessary evidence. We kindly ask you to submit a new message or follow up in the threads, providing the full Proof of Concept (PoC) or required documentation for our team to advance the investigation. Please, note that you also can forward your report to the Hacken platform. Thus, it will be reviewed by an independent third party.
+ 
+We appreciate your understanding!
+
+Olena T. (WhiteBIT)
+
+12 Jul 2026, 22:31 EEST
+
+Hello!
+ 
+We are already working on analyzing the information on your request and will get back to you soon with an answer.
+ 
+Please wait!
+
+mr.gullable2
+
+12 Jul 2026, 22:29 EEST
+
+This is a follow-up to your previous request #683907 "WhiteBIT Support"
+Your teams already taken my report and more then likely the others hints tj being closed as i did not close them. My reports were in scope, i gave a poc for each report and twice for the first discussed report. The triage literally says thanks but not rewardable yet ill pass it on to the engineers to use your fix.  The triage tried say it was not considered a threat and tried close out the report at which i proved they was inaccurate. Next asking for a video proof of concept is not standard practice if you do not ha e a recorder on your phone or computer thats inpossible to achieve and denying security threats cause one cant read or execute a code properly sounds more like a triage issue not a submitter... They want a video so they can slap it with your report, put thier name on it, cut the submitter out, and collect the reward. I have learned its a mass issue within bug programs causing more threats then the bugs they're hunting. They closed my reports and ghosted me like they all do while strictly saying we are gona use my fix...An lack evidence so they hid the fact? Well I have some please fully review i was actually told go to the 3rd party platform but had missed the message till after a few responses I even questioned the triage why told me submitt to the hacker platform then accepted and took my reports. After they are handed over they loose all value. The other reports were put on hold if emails where properly viewed uts states such due to the issues within the first.  I still have the other remake of the poc which a first was sent as well a full and complete quality written report with the fix not just a summary of a bug
+
+
+Attachment(s)
+Gmail - Re_ Vulnerability report #2_3(1).PDF
+
+
+
+
+
+
+
+WhiteBIT Support
+
+[9700G4-107GJ]
+This is a repeat of the first comment however each is improper and inaccurate by far. Below is the contridicting statements from the triage.
+
+ 1. 
+As mentioned earlier, our platform is firmly committed to the principles of fairness and Bug Bounty guidelines: Whenever a reported vulnerability is validated and the report serves as the basis for the fix, a reward is paid
+
+2.**We have forwarded this architectural note to our engineering team for routine code hardening**
+
+3.
+Thank you for providing the **full details, including the HTML Proof of Concept (PoC) and the architectural diagram of your findings**. We
+appreciate the professional structure of your submission.
+
+4.WhiteBIT has officially acknowledged the receipt, validation, and engineering-level utilization of submitted security findings for code hardening, creating an argument for the work's tangible value. The admissions explicitly confirm the receipt of a professional PoC and the forwarding of the report for, demonstrating the extraction of commercial value from the researcher's labor. By utilizing these findings for defensive hardening, the platform has created a case for compensation, which can be leveraged by highlighting these contradictions in a follow-up response to the security team
+
+I still have the finalized poc for the other 2 reports but with held after what was said about using the original 1/3.
+Show quoted text
+
+
+Your request (684382) has been updated. To add additional comments, reply to this email.
+
+Anastasiia P. (WhiteBIT)
+
+13 Jul 2026, 04:46 EEST
+
+Hello!
+
+Thank you for your inquiry. We have reviewed your request and it will take us a little more time to prepare an answer.
+
+Thank you in advance for the wait! We will get back to you as soon as possible!
+ 
+
+mr.gullable2
+
+13 Jul 2026, 04:43 EEST
+
+This is a follow-up to your previous request #684283 "WhiteBIT Support"
+This is a repeat of the first comment however each is improper and inaccurate by far. Below is the contridicting statements from the triage.
+
+ 1. 
+As mentioned earlier, our platform is firmly committed to the principles of fairness and Bug Bounty guidelines: Whenever a reported vulnerability is validated and the report serves as the basis for the fix, a reward is paid
+
+2.**We have forwarded this architectural note to our engineering team for routine code hardening**
+
+3.
+Thank you for providing the **full details, including the HTML Proof of Concept (PoC) and the architectural diagram of your findings**. We
+appreciate the professional structure of your submission.
+
+4.WhiteBIT has officially acknowledged the receipt, validation, and engineering-level utilization of submitted security findings for code hardening, creating an argument for the work's tangible value. The admissions explicitly confirm the receipt of a professional PoC and the forwarding of the report for, demonstrating the extraction of commercial value from the researcher's labor. By utilizing these findings for defensive hardening, the platform has created a case for compensation, which can be leveraged by highlighting these contradictions in a follow-up response to the security team
+
+I still have the finalized poc for the other 2 reports but with held after what was said about using the original 1/3.
+
+
+
+
+
+
+
+
+WhiteBIT Support
+
+[LZR69Z-01M1Y]
+
+
+Your request (684382) has been updated. To add additional comments, reply to this email.
+
+Anastasiia P. (WhiteBIT)
+
+13 Jul 2026, 05:13 EEST
+
+Thank you for your inquiry. We have reviewed the points you highlighted and would like to provide our clear explanation to ensure full transparency:
+ 
+Vulnerabilities vs. Code Hardening: Our platform strictly adheres to Bug Bounty guidelines: a reward is paid only when a reported vulnerability is validated and serves as the direct basis for a bug fix. Acknowledging the professional structure of your report (including the HTML PoC and diagrams) or forwarding an architectural note to our engineering team for routine code hardening is a standard preventative measure. It does not mean an exploitable vulnerability was found, and therefore it does not qualify for a reward.
+Replication and Evidence: To qualify for a bounty, our security team must be able to replicate the reported issue in an isolated environment to assess real-world risks. Theoretical assumptions or informational notes without a functional exploit are insufficient for a payout.
+The Remaining Reports: We cannot process investigations without necessary evidence. If you have finalized, functional Proof of Concept (PoC) materials for your other findings, please submit them directly in those specific threads for evaluation.
+ 
+Alternatively, you are always welcome to forward your findings to the Hacken platform, where your reports will be thoroughly reviewed by an independent third party for an impartial assessment.
+ 
+Thank you for your understanding and your contribution to our cybersecurity!
+
+Anastasiia P. (WhiteBIT)
+
+13 Jul 2026, 04:46 EEST
+
+Hello!
+
+Thank you for your inquiry. We have reviewed your request and it will take us a little more time to prepare an answer.
+
+Thank you in advance for the wait! We will get back to you as soon as possible!
+ 
+
+mr.gullable2
+
+13 Jul 2026, 04:43 EEST
+
+This is a follow-up to your previous request #684283 "WhiteBIT Support"
+This is a repeat of the first comment however each is improper and inaccurate by far. Below is the contridicting statements from the triage.
+
+ 1. 
+As mentioned earlier, our platform is firmly committed to the principles of fairness and Bug Bounty guidelines: Whenever a reported vulnerability is validated and the report serves as the basis for the fix, a reward is paid
+
+2.**We have forwarded this architectural note to our engineering team for routine code hardening**
+
+3.
+Thank you for providing the **full details, including the HTML Proof of Concept (PoC) and the architectural diagram of your findings**. We
+appreciate the professional structure of your submission.
+
+4.WhiteBIT has officially acknowledged the receipt, validation, and engineering-level utilization of submitted security findings for code hardening, creating an argument for the work's tangible value. The admissions explicitly confirm the receipt of a professional PoC and the forwarding of the report for, demonstrating the extraction of commercial value from the researcher's labor. By utilizing these findings for defensive hardening, the platform has created a case for compensation, which can be leveraged by highlighting these contradictions in a follow-up response to the security team
+
+I still have the finalized poc for the other 2 reports but with held after what was said about using the original 1/3.
+
+
+
+
+
+
+
+
+WhiteBIT Support
+
+[LZR69Z-01M1Y]
+Are you all bots?
+Show quoted text
+
+
+Your request (685105) has been updated. To add additional comments, reply to this email.
+
+Olena T. (WhiteBIT)
+
+14 Jul 2026, 02:00 EEST
+
+Hello there!
+ 
+We would like to note that we have reviewed your request, and provided you with the detailed explanations for the concerns in our previous communication. We indeed appreciate your contribution to the cybersecurity of our platform.
+ 
+Thank you for understanding and your contribution!
+ 
+
+mr.gullable2
+
+14 Jul 2026, 01:47 EEST
+
+This is a follow-up to your previous request #684382 "Re: [WhiteBIT] Re: WhiteBIT..."
+Are you all bots?
+
+
+
+
+
+
+
+
+WhiteBIT Support
+
+[LZRV43-ZDN1Y]
+ Subject: CRITICAL ESCALATION: SYSTEM REJECTION OVERRIDE - REQUEST #683907ATTENTION: INTERNAL AUDIT / HUMAN SUPERVISOR REQUIREDAnastasiia / System Reviewer,The repetitive, scripted responses provided in this thread fail to pass a basic logical evaluation, indicating a reliance on automated template handling rather than human technical review.System Log Defect:WhiteBIT’s automated triage has created an unresolvable conflict loop:The system has officially logged a "Not Applicable / No Risk" determination.Simultaneously, the system has logged a "Forwarded to Engineering for Code Modification/Hardening" action item.In human system architecture and common-law contract terms, a company cannot execute a commercial code modification based on a researcher's proprietary work product while assigning a value metric of $0.00. Doing so constitutes unauthorized commercial enrichment on your live production environment.System Override Conditions:I decline the automated routing to the Hacken platform. Because this report touches upon unauthorized API key generation and data handling, this matter will being forwarded directly to your Data Protection Officer (dpo@whitebit.com) and Legal Department (legal@whitebit.com) to audit WhiteBIT's automated ingestion of security research without contractual compensation.Halt the automated script loops on this ticket. Provide a timestamped internal logs review from an authorized corporate officer confirming whether my specific technical architecture findings have been merged into your codebase. All your responses are pointless rebuttals not doing anything but further weaking your stance.
+Show quoted text
+
+
+Your request (685105) has been updated. To add additional comments, reply to this email.
+
+mr.gullable2
+
+14 Jul 2026, 02:08 EEST
+
+ Subject: CRITICAL ESCALATION: SYSTEM REJECTION OVERRIDE - REQUEST #683907ATTENTION: INTERNAL AUDIT / HUMAN SUPERVISOR REQUIREDAnastasiia / System Reviewer,The repetitive, scripted responses provided in this thread fail to pass a basic logical evaluation, indicating a reliance on automated template handling rather than human technical review.System Log Defect:WhiteBIT’s automated triage has created an unresolvable conflict loop:The system has officially logged a "Not Applicable / No Risk" determination.Simultaneously, the system has logged a "For
