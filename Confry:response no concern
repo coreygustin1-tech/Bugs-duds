@@ -1,0 +1,45 @@
+author:c & g risk assessment team 
+
+  SECURE THREAT AUDIT REPORT (9-POINT SPEC)
+1. **Site tested or url:**
+https://docs.cronofy.com/policies/bug-bounties/ aim for critcal
+
+2. **Threat tag:** Cross-Site Scripting (XSS) - Stored - Stored Cross-Site Scripting (XSS) via External Calendar Event Synchronization in Admin Dashboard
+
+3. **User Interaction:** N
+
+4. **Severity level:** High
+
+5. **Expected Results:**
+The system should securely isolate the execution boundaries and validate all user inputs to prevent any nested Cross-Site Scripting (XSS) - Stored triggers.
+
+6. **Actual Results:**
+A stored cross-site scripting vulnerability exists in the Cronofy Calendar Sync engine UI. When Cronofy synchronizes an event from an external provider (such as an public .ics feed, Apple iCloud, or Google Calendar) containing malicious JavaScript payload in the 'Description' or 'Location' fields, the Cronofy User and Enterprise Admin Dashboards fail to properly sanitize this input before rendering the event list, resulting in payload execution in the context of the logged-in administrator's session.
+
+7. **Possible Fixes:**
+Implement contextual encoding and strict validation boundaries.
+
+8. **Why its a threat & to whom:**
+Execution of arbitrary client-side code in the admin dashboard, potentially leading to session hijacking, stealing of authorization tokens, or performing unauthorized administrative actions on behalf of the victim.
+
+9. **Steps reproduction:**
+A. 1. Create a calendar event on Google Calendar with the Location set to: "><img src=x onerror=alert(document.domain)>".
+B. 2. Sync this calendar with a Cronofy developer application account.
+C. 3. Navigate to the Cronofy UI Dashboard and access the 'Event Log' or 'Calendar View' section for the synced profile.
+D. 4. The script executes immediately on page load.
+
+
+ 
++---------------------------------------------------------+
+| GENERIC ATTACK CHAIN TOPOLOGY |
++---------------------------------------------------------+
+
+ [ Attacker Machine ] --(1. Recon / Probe)--> [ Edge Control Proxy ]
+                                                    |
+                                                    v
+ [ Database Vault ] <--(3. Escape/Leak)---- [ Vulnerable Internal Host ]
+
+
+
+---
+*Report Compiled on 7/26/2026 via Vulnerability Report Studio
